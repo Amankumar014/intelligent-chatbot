@@ -1,0 +1,18 @@
+streamlit
+langchain
+langgraph
+langchain-community
+langchain-openai
+langchain-huggingface
+duckduckgo-search
+python-dotenv
+requests
+pypdf
+faiss-cpu
+sentence-transformers
+torch
+# pandasai
+# pandas
+# openpyxl
+# python-docx
+# langchain-core
